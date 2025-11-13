@@ -1,0 +1,501 @@
+Sale_ID,Date,Product_ID,Product_Name,Category,Brand,Size,Finish,Color,Base_Price_per_sqft,Discount(%),GST(%),Final_Price_per_sqft,Quantity_Sold,Customer_Name,City,Payment_Mode,Warehouse_Location,Quantity_in_Stock,Reorder_Level,Supplier_Name,Total_Amount
+S0001,2025-05-13,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,346,Customer_40,Nagpur,UPI,Pune,1712,461,Somany Dealers,18372.6
+S0002,2025-08-12,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,59,Customer_68,Mumbai,Cash,Aurangabad,1352,426,Marble India,4532.38
+S0003,2025-08-17,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,263,Customer_131,Nashik,Credit Card,Aurangabad,140,430,Orientbell Co.,22110.41
+S0004,2025-04-07,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,407,Customer_80,Kolhapur,Bank Transfer,Pune,1476,132,Somany Dealers,43341.43
+S0005,2025-03-29,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,456,Customer_169,Pune,UPI,Nagpur,721,143,Orientbell Co.,24213.6
+S0006,2025-03-18,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,183,Customer_16,Aurangabad,UPI,Mumbai,1956,380,Kajaria Tiles,9717.3
+S0007,2025-06-16,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,276,Customer_146,Pune,Cash,Aurangabad,428,336,Orientbell Co.,16121.16
+S0008,2025-09-23,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,169,Customer_140,Nashik,Cash,Nagpur,1050,405,Nitco Tiles,12982.58
+S0009,2025-06-16,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,168,Customer_108,Solapur,Bank Transfer,Mumbai,457,485,Nitco Tiles,9812.88
+S0010,2025-01-14,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,136,Customer_29,Mumbai,UPI,Nagpur,1738,345,Orientbell Co.,7943.76
+S0011,2025-07-23,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,266,Customer_118,Pune,Cash,Mumbai,774,194,Johnson Tiles,14124.6
+S0012,2025-05-25,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,273,Customer_77,Nagpur,UPI,Pune,509,348,Orientbell Co.,29071.77
+S0013,2025-02-19,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,200,Customer_80,Nashik,UPI,Nashik,988,302,Marble India,16814.0
+S0014,2025-10-19,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,126,Customer_77,Kolhapur,UPI,Aurangabad,1537,360,Orientbell Co.,10943.1
+S0015,2025-03-09,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,475,Customer_155,Nashik,Bank Transfer,Mumbai,1568,444,Johnson Tiles,27744.75
+S0016,2025-05-24,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,376,Customer_117,Mumbai,Bank Transfer,Nashik,1690,229,Kajaria Tiles,28884.32
+S0017,2025-06-11,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,289,Customer_58,Pune,Cash,Nagpur,225,418,Marble India,15345.9
+S0018,2025-04-02,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,88,Customer_115,Nagpur,Credit Card,Nagpur,1106,201,Kajaria Tiles,9371.12
+S0019,2025-06-22,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,160,Customer_61,Aurangabad,Credit Card,Mumbai,169,272,Marble India,12291.2
+S0020,2025-02-02,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,398,Customer_84,Kolhapur,Credit Card,Pune,796,463,Nitco Tiles,21133.8
+S0021,2025-08-01,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,179,Customer_106,Kolhapur,Cash,Nashik,161,257,Johnson Tiles,15048.53
+S0022,2025-10-10,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,197,Customer_90,Solapur,Bank Transfer,Pune,1415,318,Kajaria Tiles,11506.77
+S0023,2025-03-24,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,335,Customer_72,Aurangabad,Credit Card,Pune,442,206,Kajaria Tiles,28163.45
+S0024,2025-09-20,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,228,Customer_155,Kolhapur,Cash,Pune,637,466,Johnson Tiles,24279.72
+S0025,2025-04-15,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,233,Customer_88,Thane,Credit Card,Mumbai,610,424,Johnson Tiles,12372.3
+S0026,2025-09-02,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,407,Customer_170,Solapur,Cash,Mumbai,722,139,Marble India,23772.87
+S0027,2025-06-20,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,286,Customer_185,Kolhapur,Bank Transfer,Nagpur,1812,298,Orientbell Co.,30456.14
+S0028,2025-02-15,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,280,Customer_60,Solapur,UPI,Mumbai,1925,130,Orientbell Co.,24318.0
+S0029,2025-09-15,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,303,Customer_158,Kolhapur,Cash,Mumbai,1232,294,Kajaria Tiles,25473.21
+S0030,2025-08-26,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,230,Customer_126,Pune,Credit Card,Aurangabad,118,466,Somany Dealers,19336.1
+S0031,2025-03-13,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,168,Customer_119,Pune,Cash,Mumbai,1707,400,Marble India,9812.88
+S0032,2025-03-27,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,273,Customer_151,Pune,UPI,Pune,1346,163,Nitco Tiles,29071.77
+S0033,2025-04-30,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,266,Customer_139,Nagpur,UPI,Nashik,1811,499,Marble India,14124.6
+S0034,2025-04-28,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,79,Customer_176,Solapur,UPI,Nagpur,778,136,Johnson Tiles,8412.71
+S0035,2025-02-16,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,393,Customer_43,Thane,Cash,Pune,572,425,Johnson Tiles,41850.57
+S0036,2025-05-23,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,196,Customer_70,Aurangabad,Cash,Nashik,596,276,Marble India,17022.6
+S0037,2025-06-08,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,468,Customer_190,Nagpur,Bank Transfer,Pune,159,491,Nitco Tiles,49837.32
+S0038,2025-09-08,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,378,Customer_172,Aurangabad,Cash,Pune,951,181,Johnson Tiles,29037.96
+S0039,2025-10-05,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,431,Customer_104,Pune,Bank Transfer,Nagpur,1193,500,Marble India,45897.19
+S0040,2025-06-03,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,176,Customer_57,Kolhapur,Cash,Aurangabad,540,152,Johnson Tiles,10280.16
+S0041,2025-05-08,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,452,Customer_87,Mumbai,Bank Transfer,Nagpur,1395,388,Nitco Tiles,37999.64
+S0042,2025-08-17,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,203,Customer_25,Solapur,Credit Card,Nagpur,1414,138,Marble India,11857.23
+S0043,2025-09-19,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,400,Customer_67,Mumbai,Bank Transfer,Nashik,1192,136,Nitco Tiles,34740.0
+S0044,2025-10-06,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,137,Customer_195,Thane,Credit Card,Pune,597,141,Orientbell Co.,8002.17
+S0045,2025-05-03,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,405,Customer_96,Pune,Cash,Aurangabad,611,374,Somany Dealers,23656.05
+S0046,2025-02-25,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,421,Customer_103,Thane,Cash,Pune,460,387,Marble India,36563.85
+S0047,2025-04-01,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,346,Customer_105,Solapur,UPI,Pune,358,500,Johnson Tiles,29088.22
+S0048,2025-07-23,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,170,Customer_180,Thane,Bank Transfer,Nashik,1021,218,Johnson Tiles,14764.5
+S0049,2025-01-26,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,78,Customer_68,Mumbai,Credit Card,Mumbai,219,304,Somany Dealers,4555.98
+S0050,2025-05-29,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,284,Customer_127,Mumbai,UPI,Nashik,858,484,Johnson Tiles,21816.88
+S0051,2025-09-13,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,480,Customer_159,Kolhapur,UPI,Aurangabad,1665,121,Marble India,25488.0
+S0052,2025-06-19,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,404,Customer_139,Pune,Credit Card,Pune,1696,488,Marble India,35087.4
+S0053,2025-01-16,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,232,Customer_179,Solapur,UPI,Mumbai,663,500,Kajaria Tiles,19504.24
+S0054,2025-09-04,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,346,Customer_200,Solapur,Cash,Aurangabad,1250,171,Orientbell Co.,29088.22
+S0055,2025-07-26,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,329,Customer_68,Thane,Bank Transfer,Nagpur,880,205,Marble India,17469.9
+S0056,2025-06-03,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,493,Customer_179,Pune,Cash,Aurangabad,340,500,Somany Dealers,41446.51
+S0057,2025-08-31,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,239,Customer_147,Nashik,Cash,Aurangabad,1712,387,Kajaria Tiles,20757.15
+S0058,2025-09-18,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,394,Customer_176,Aurangabad,Cash,Nashik,782,305,Kajaria Tiles,30267.08
+S0059,2025-10-02,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,177,Customer_88,Nagpur,Cash,Aurangabad,486,224,Marble India,13597.14
+S0060,2025-06-24,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,124,Customer_76,Nagpur,Cash,Pune,1996,165,Johnson Tiles,6584.4
+S0061,2025-09-22,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,479,Customer_148,Solapur,Cash,Nagpur,1645,312,Somany Dealers,51008.71
+S0062,2025-02-08,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,433,Customer_187,Nagpur,UPI,Nashik,1928,313,Marble India,37606.05
+S0063,2025-03-05,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,64,Customer_130,Mumbai,UPI,Nagpur,1227,469,Kajaria Tiles,5558.4
+S0064,2025-03-25,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,304,Customer_193,Kolhapur,Credit Card,Pune,981,278,Johnson Tiles,26402.4
+S0065,2025-04-29,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,317,Customer_10,Aurangabad,Cash,Nagpur,1668,137,Nitco Tiles,16832.7
+S0066,2025-07-29,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,134,Customer_51,Nagpur,Bank Transfer,Aurangabad,1485,445,Marble India,7826.94
+S0067,2025-10-07,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,225,Customer_69,Mumbai,Bank Transfer,Pune,1338,241,Kajaria Tiles,23960.25
+S0068,2025-08-11,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,157,Customer_18,Nagpur,Bank Transfer,Nashik,779,274,Orientbell Co.,16718.93
+S0069,2025-04-03,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,488,Customer_185,Aurangabad,UPI,Mumbai,719,186,Nitco Tiles,51967.12
+S0070,2025-08-29,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,169,Customer_90,Kolhapur,Credit Card,Nashik,1784,223,Johnson Tiles,17996.81
+S0071,2025-09-13,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,63,Customer_126,Aurangabad,Credit Card,Pune,1661,436,Somany Dealers,3345.3
+S0072,2025-04-05,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,255,Customer_47,Solapur,Cash,Nashik,1518,451,Marble India,21437.85
+S0073,2025-05-18,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,426,Customer_75,Pune,Bank Transfer,Nashik,1217,132,Marble India,36998.1
+S0074,2025-02-13,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,440,Customer_154,Kolhapur,Bank Transfer,Mumbai,1761,388,Orientbell Co.,38214.0
+S0075,2025-08-12,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,429,Customer_20,Solapur,Bank Transfer,Aurangabad,843,446,Somany Dealers,37258.65
+S0076,2025-04-08,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,160,Customer_171,Pune,UPI,Mumbai,1008,124,Nitco Tiles,12291.2
+S0077,2025-10-07,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,465,Customer_26,Mumbai,UPI,Pune,1044,381,Johnson Tiles,24691.5
+S0078,2025-06-26,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,103,Customer_194,Solapur,UPI,Nagpur,1501,469,Orientbell Co.,7912.46
+S0079,2025-01-24,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,418,Customer_48,Pune,Cash,Aurangabad,602,162,Marble India,24415.38
+S0080,2025-01-06,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,377,Customer_25,Kolhapur,Credit Card,Mumbai,1466,350,Somany Dealers,40146.73
+S0081,2025-06-06,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,290,Customer_109,Thane,Bank Transfer,Mumbai,1339,462,Nitco Tiles,15399.0
+S0082,2025-04-18,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,137,Customer_1,Solapur,Bank Transfer,Nashik,594,272,Kajaria Tiles,14589.13
+S0083,2025-02-08,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,394,Customer_195,Aurangabad,UPI,Nagpur,1357,241,Johnson Tiles,20921.4
+S0084,2025-08-18,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,335,Customer_44,Mumbai,Credit Card,Mumbai,1229,359,Kajaria Tiles,17788.5
+S0085,2025-05-04,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,88,Customer_24,Nagpur,UPI,Nashik,1246,303,Nitco Tiles,6760.16
+S0086,2025-02-28,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,156,Customer_52,Thane,Credit Card,Pune,256,400,Orientbell Co.,13114.92
+S0087,2025-02-23,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,250,Customer_101,Nashik,Bank Transfer,Nashik,1770,247,Johnson Tiles,19205.0
+S0088,2025-05-21,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,340,Customer_165,Aurangabad,Bank Transfer,Aurangabad,1232,307,Nitco Tiles,18054.0
+S0089,2025-09-30,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,420,Customer_11,Mumbai,UPI,Nashik,1501,340,Somany Dealers,35309.4
+S0090,2025-09-23,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,133,Customer_75,Thane,Credit Card,Mumbai,380,314,Somany Dealers,14163.17
+S0091,2025-02-15,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,169,Customer_172,Nashik,Credit Card,Pune,1949,174,Orientbell Co.,14207.83
+S0092,2025-02-08,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,213,Customer_99,Nagpur,Cash,Aurangabad,494,202,Kajaria Tiles,18499.05
+S0093,2025-04-11,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,352,Customer_32,Nashik,UPI,Pune,289,389,Johnson Tiles,37484.48
+S0094,2025-07-02,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,209,Customer_96,Pune,Cash,Nagpur,1873,122,Orientbell Co.,22256.41
+S0095,2025-08-10,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,299,Customer_144,Thane,Credit Card,Nagpur,1982,103,Somany Dealers,15876.9
+S0096,2025-01-10,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,388,Customer_25,Kolhapur,Cash,Pune,1018,364,Marble India,41318.12
+S0097,2025-10-15,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,335,Customer_162,Solapur,UPI,Nagpur,506,355,Johnson Tiles,35674.15
+S0098,2025-05-06,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,179,Customer_142,Thane,Bank Transfer,Pune,920,368,Kajaria Tiles,15546.15
+S0099,2025-04-21,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,203,Customer_197,Aurangabad,Bank Transfer,Mumbai,462,352,Kajaria Tiles,17066.21
+S0100,2025-09-08,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,129,Customer_69,Thane,UPI,Mumbai,998,366,Kajaria Tiles,13737.21
+S0101,2025-08-31,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,132,Customer_96,Thane,UPI,Nashik,490,110,Kajaria Tiles,10140.24
+S0102,2025-01-02,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,432,Customer_16,Aurangabad,Cash,Mumbai,1454,350,Johnson Tiles,33186.24
+S0103,2025-04-05,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,248,Customer_178,Kolhapur,Credit Card,Aurangabad,249,343,Somany Dealers,14485.68
+S0104,2025-01-07,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,446,Customer_37,Mumbai,UPI,Mumbai,1978,167,Marble India,26050.86
+S0105,2025-01-27,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,473,Customer_103,Aurangabad,UPI,Mumbai,169,177,Johnson Tiles,41080.05
+S0106,2025-03-13,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,74,Customer_19,Mumbai,Cash,Nashik,1306,369,Nitco Tiles,4322.34
+S0107,2025-04-12,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,99,Customer_189,Mumbai,UPI,Nashik,101,467,Somany Dealers,10542.51
+S0108,2025-10-03,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,61,Customer_16,Thane,Cash,Nashik,232,260,Orientbell Co.,6495.89
+S0109,2025-02-18,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,452,Customer_116,Aurangabad,Credit Card,Nashik,769,188,Marble India,39256.2
+S0110,2025-08-07,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,260,Customer_182,Solapur,Bank Transfer,Aurangabad,805,197,Marble India,22581.0
+S0111,2025-07-02,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,284,Customer_130,Nagpur,Cash,Aurangabad,524,485,Marble India,15080.4
+S0112,2025-03-26,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,85,Customer_163,Thane,UPI,Aurangabad,582,336,Marble India,4964.85
+S0113,2025-07-24,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,383,Customer_8,Nashik,Bank Transfer,Mumbai,962,241,Kajaria Tiles,29422.06
+S0114,2025-06-27,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,480,Customer_81,Nagpur,Bank Transfer,Mumbai,591,395,Kajaria Tiles,51115.2
+S0115,2025-03-20,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,192,Customer_28,Kolhapur,Cash,Mumbai,418,458,Marble India,14749.44
+S0116,2025-07-13,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,179,Customer_61,Pune,Cash,Nagpur,1646,412,Somany Dealers,13750.78
+S0117,2025-10-01,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,260,Customer_173,Solapur,UPI,Aurangabad,731,170,Johnson Tiles,22581.0
+S0118,2025-03-05,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,78,Customer_139,Pune,Bank Transfer,Aurangabad,1745,203,Nitco Tiles,5991.96
+S0119,2025-01-01,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,195,Customer_99,Pune,UPI,Nagpur,433,419,Nitco Tiles,14979.9
+S0120,2025-08-18,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,409,Customer_135,Mumbai,UPI,Aurangabad,600,129,Nitco Tiles,43554.41
+S0121,2025-04-29,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,188,Customer_120,Solapur,Credit Card,Mumbai,613,440,Johnson Tiles,10981.08
+S0122,2025-03-09,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,366,Customer_42,Aurangabad,UPI,Nashik,1777,218,Somany Dealers,30769.62
+S0123,2025-07-06,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,277,Customer_26,Kolhapur,UPI,Mumbai,1465,483,Marble India,16179.57
+S0124,2025-01-26,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,290,Customer_102,Mumbai,UPI,Pune,366,449,Johnson Tiles,16938.9
+S0125,2025-05-20,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,472,Customer_24,Thane,Cash,Nashik,1297,361,Kajaria Tiles,36259.04
+S0126,2025-05-03,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,473,Customer_155,Nashik,Credit Card,Nashik,397,193,Kajaria Tiles,27627.93
+S0127,2025-07-22,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,146,Customer_3,Nashik,Cash,Pune,1456,403,Orientbell Co.,8527.86
+S0128,2025-02-11,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,213,Customer_192,Kolhapur,Credit Card,Nashik,940,266,Johnson Tiles,11310.3
+S0129,2025-08-24,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,462,Customer_71,Mumbai,UPI,Aurangabad,1291,139,Orientbell Co.,24532.2
+S0130,2025-01-04,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,146,Customer_192,Solapur,Cash,Nagpur,191,271,Marble India,15547.54
+S0131,2025-02-26,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,412,Customer_197,Pune,UPI,Nashik,419,160,Johnson Tiles,34636.84
+S0132,2025-04-29,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,354,Customer_189,Nagpur,UPI,Pune,1397,100,Somany Dealers,30744.9
+S0133,2025-02-16,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,444,Customer_21,Pune,Cash,Nagpur,532,123,Kajaria Tiles,38561.4
+S0134,2025-10-16,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,195,Customer_93,Pune,Cash,Nagpur,1462,419,Kajaria Tiles,16935.75
+S0135,2025-07-22,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,247,Customer_149,Nashik,Bank Transfer,Pune,1358,475,Kajaria Tiles,14427.27
+S0136,2025-02-17,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,393,Customer_48,Kolhapur,Cash,Mumbai,1185,271,Johnson Tiles,33039.51
+S0137,2025-02-08,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,109,Customer_78,Kolhapur,Bank Transfer,Pune,1168,212,Nitco Tiles,11607.41
+S0138,2025-07-20,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,233,Customer_81,Aurangabad,Credit Card,Nashik,1024,209,Somany Dealers,24812.17
+S0139,2025-04-29,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,418,Customer_189,Nagpur,Bank Transfer,Nashik,677,201,Orientbell Co.,44512.82
+S0140,2025-03-22,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,124,Customer_14,Kolhapur,Bank Transfer,Aurangabad,534,231,Nitco Tiles,10769.4
+S0141,2025-02-27,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,283,Customer_29,Aurangabad,Cash,Aurangabad,1463,207,Orientbell Co.,30136.67
+S0142,2025-01-10,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,132,Customer_140,Pune,Credit Card,Nashik,1735,395,Johnson Tiles,14056.68
+S0143,2025-04-23,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,182,Customer_11,Kolhapur,UPI,Nashik,1478,383,Nitco Tiles,15806.7
+S0144,2025-05-16,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,446,Customer_63,Solapur,Cash,Mumbai,297,251,Johnson Tiles,23682.6
+S0145,2025-03-24,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,127,Customer_188,Thane,Credit Card,Nashik,1208,399,Nitco Tiles,13524.23
+S0146,2025-02-11,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,374,Customer_107,Pune,UPI,Nashik,1157,219,Orientbell Co.,39827.26
+S0147,2025-10-28,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,275,Customer_146,Mumbai,Cash,Mumbai,760,279,Kajaria Tiles,21125.5
+S0148,2025-05-06,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,61,Customer_157,Solapur,Bank Transfer,Mumbai,800,433,Orientbell Co.,3239.1
+S0149,2025-08-17,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,171,Customer_84,Pune,Bank Transfer,Mumbai,1716,206,Kajaria Tiles,9988.11
+S0150,2025-05-22,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,136,Customer_38,Kolhapur,Cash,Aurangabad,1213,316,Somany Dealers,7221.6
+S0151,2025-09-09,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,154,Customer_146,Pune,UPI,Nagpur,1100,300,Orientbell Co.,16399.46
+S0152,2025-08-25,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,192,Customer_163,Kolhapur,Bank Transfer,Pune,1089,297,Kajaria Tiles,14749.44
+S0153,2025-04-10,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,97,Customer_15,Aurangabad,Bank Transfer,Pune,1887,270,Nitco Tiles,8154.79
+S0154,2025-05-20,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,242,Customer_36,Mumbai,UPI,Pune,1083,386,Orientbell Co.,20344.94
+S0155,2025-03-15,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,121,Customer_154,Kolhapur,Cash,Mumbai,1915,240,Somany Dealers,12885.29
+S0156,2025-02-02,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,153,Customer_37,Pune,Bank Transfer,Nagpur,1004,390,Marble India,13288.05
+S0157,2025-10-06,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,165,Customer_68,Kolhapur,Credit Card,Pune,972,167,Somany Dealers,13871.55
+S0158,2025-05-07,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,176,Customer_143,Aurangabad,Bank Transfer,Nashik,532,401,Kajaria Tiles,14796.32
+S0159,2025-07-05,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,293,Customer_23,Aurangabad,Bank Transfer,Mumbai,692,304,Marble India,15558.3
+S0160,2025-10-01,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,428,Customer_20,Kolhapur,Bank Transfer,Mumbai,1120,391,Johnson Tiles,24999.48
+S0161,2025-01-07,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,169,Customer_65,Thane,Cash,Nagpur,1172,153,Kajaria Tiles,9871.29
+S0162,2025-06-06,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,410,Customer_110,Kolhapur,Cash,Mumbai,1972,167,Nitco Tiles,35608.5
+S0163,2025-01-09,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,391,Customer_67,Solapur,Credit Card,Mumbai,275,179,Marble India,33958.35
+S0164,2025-08-24,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,105,Customer_136,Aurangabad,UPI,Nashik,1604,170,Orientbell Co.,8066.1
+S0165,2025-10-05,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,220,Customer_141,Nagpur,Cash,Nashik,1434,179,Somany Dealers,19107.0
+S0166,2025-04-15,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,246,Customer_25,Pune,Bank Transfer,Nashik,805,343,Nitco Tiles,20681.22
+S0167,2025-05-22,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,465,Customer_107,Kolhapur,UPI,Pune,571,351,Nitco Tiles,49517.85
+S0168,2025-05-08,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,479,Customer_45,Solapur,UPI,Aurangabad,221,137,Marble India,36796.78
+S0169,2025-08-11,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,368,Customer_54,Pune,Cash,Aurangabad,1041,456,Johnson Tiles,39188.32
+S0170,2025-10-12,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,71,Customer_89,Mumbai,Cash,Nashik,1778,372,Nitco Tiles,6166.35
+S0171,2025-05-12,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,91,Customer_15,Mumbai,Cash,Pune,1513,338,Somany Dealers,9690.59
+S0172,2025-09-12,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,455,Customer_141,Nagpur,UPI,Aurangabad,539,379,Nitco Tiles,26576.55
+S0173,2025-10-11,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,442,Customer_8,Mumbai,UPI,Mumbai,1109,494,Orientbell Co.,23470.2
+S0174,2025-01-22,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,315,Customer_185,Solapur,UPI,Nagpur,1741,128,Johnson Tiles,27357.75
+S0175,2025-05-03,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,490,Customer_175,Nagpur,Credit Card,Mumbai,417,134,Johnson Tiles,42556.5
+S0176,2025-02-27,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,362,Customer_22,Nashik,Cash,Aurangabad,1073,486,Kajaria Tiles,31439.7
+S0177,2025-03-25,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,265,Customer_183,Nagpur,Cash,Mumbai,1093,296,Orientbell Co.,20357.3
+S0178,2025-09-21,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,291,Customer_49,Kolhapur,UPI,Mumbai,1666,200,Johnson Tiles,30988.59
+S0179,2025-05-13,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,109,Customer_4,Nagpur,Bank Transfer,Aurangabad,1244,132,Somany Dealers,6366.69
+S0180,2025-02-01,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,346,Customer_148,Thane,Cash,Aurangabad,1922,111,Somany Dealers,20209.86
+S0181,2025-08-09,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,90,Customer_107,Pune,Cash,Pune,154,372,Johnson Tiles,7566.3
+S0182,2025-06-08,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,437,Customer_109,Aurangabad,Bank Transfer,Nashik,1721,322,Marble India,25525.17
+S0183,2025-09-16,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,400,Customer_199,Nashik,Cash,Pune,1330,202,Nitco Tiles,42596.0
+S0184,2025-01-26,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,500,Customer_156,Thane,Bank Transfer,Mumbai,1760,298,Orientbell Co.,42035.0
+S0185,2025-08-12,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,73,Customer_9,Solapur,UPI,Mumbai,1988,486,Somany Dealers,6137.11
+S0186,2025-10-25,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,470,Customer_183,Nagpur,Bank Transfer,Nagpur,821,237,Nitco Tiles,27452.7
+S0187,2025-07-12,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,266,Customer_128,Solapur,Credit Card,Mumbai,393,344,Marble India,15537.06
+S0188,2025-07-13,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,314,Customer_67,Kolhapur,Cash,Pune,1009,267,Orientbell Co.,18340.74
+S0189,2025-01-04,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,371,Customer_66,Pune,UPI,Aurangabad,1875,108,Kajaria Tiles,21670.11
+S0190,2025-02-20,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,471,Customer_139,Aurangabad,UPI,Mumbai,111,416,Somany Dealers,36182.22
+S0191,2025-02-28,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,402,Customer_33,Solapur,UPI,Mumbai,871,236,Johnson Tiles,34913.7
+S0192,2025-05-09,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,146,Customer_64,Nashik,Bank Transfer,Pune,295,478,Nitco Tiles,15547.54
+S0193,2025-07-29,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,278,Customer_20,Pune,UPI,Mumbai,1429,130,Marble India,29604.22
+S0194,2025-02-02,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,491,Customer_13,Mumbai,Bank Transfer,Pune,827,498,Kajaria Tiles,26072.1
+S0195,2025-01-18,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,360,Customer_23,Solapur,Bank Transfer,Nagpur,1866,309,Marble India,19116.0
+S0196,2025-03-29,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,152,Customer_111,Solapur,Cash,Aurangabad,1943,382,Nitco Tiles,8071.2
+S0197,2025-06-13,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,475,Customer_51,Solapur,Cash,Mumbai,1779,342,Johnson Tiles,50582.75
+S0198,2025-09-18,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,477,Customer_146,Kolhapur,Bank Transfer,Nashik,1825,285,Somany Dealers,27861.57
+S0199,2025-01-16,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,475,Customer_153,Aurangabad,UPI,Nashik,443,113,Johnson Tiles,36489.5
+S0200,2025-07-26,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,118,Customer_172,Nagpur,Bank Transfer,Mumbai,1617,149,Kajaria Tiles,12565.82
+S0201,2025-01-18,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,372,Customer_137,Aurangabad,Bank Transfer,Nagpur,1892,448,Orientbell Co.,28577.04
+S0202,2025-05-01,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,476,Customer_108,Thane,Credit Card,Nagpur,1306,323,Orientbell Co.,36566.32
+S0203,2025-08-12,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,410,Customer_125,Solapur,UPI,Pune,740,465,Johnson Tiles,34468.7
+S0204,2025-06-09,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,262,Customer_197,Nashik,UPI,Nashik,1407,404,Marble India,27900.38
+S0205,2025-06-19,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,364,Customer_124,Solapur,Credit Card,Pune,1378,344,Somany Dealers,30601.48
+S0206,2025-08-27,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,116,Customer_125,Nagpur,Bank Transfer,Nashik,831,305,Orientbell Co.,8911.12
+S0207,2025-02-04,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,231,Customer_78,Thane,Credit Card,Pune,171,313,Somany Dealers,17745.42
+S0208,2025-04-26,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,396,Customer_62,Mumbai,Cash,Mumbai,1053,125,Somany Dealers,34392.6
+S0209,2025-01-07,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,442,Customer_169,Aurangabad,Cash,Aurangabad,314,453,Johnson Tiles,38387.7
+S0210,2025-03-09,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,254,Customer_130,Solapur,Bank Transfer,Mumbai,638,457,Marble India,21353.78
+S0211,2025-07-19,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,492,Customer_170,Thane,Cash,Aurangabad,959,141,Kajaria Tiles,42730.2
+S0212,2025-01-12,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,322,Customer_121,Aurangabad,UPI,Nagpur,862,204,Johnson Tiles,27965.7
+S0213,2025-03-07,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,219,Customer_161,Nagpur,UPI,Nagpur,944,469,Nitco Tiles,11628.9
+S0214,2025-08-10,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,224,Customer_144,Kolhapur,UPI,Nashik,748,125,Johnson Tiles,18831.68
+S0215,2025-10-20,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,263,Customer_34,Aurangabad,Bank Transfer,Aurangabad,486,186,Orientbell Co.,28006.87
+S0216,2025-03-05,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,150,Customer_51,Aurangabad,Credit Card,Nagpur,602,199,Marble India,7965.0
+S0217,2025-05-12,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,163,Customer_139,Kolhapur,Bank Transfer,Pune,366,481,Orientbell Co.,9520.83
+S0218,2025-08-19,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,495,Customer_109,Solapur,Cash,Pune,1677,144,Kajaria Tiles,26284.5
+S0219,2025-07-01,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,161,Customer_114,Kolhapur,Credit Card,Nagpur,199,150,Orientbell Co.,13535.27
+S0220,2025-01-21,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,54,Customer_120,Solapur,Cash,Pune,1855,397,Somany Dealers,4539.78
+S0221,2025-04-20,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,329,Customer_107,Solapur,Credit Card,Mumbai,622,127,Johnson Tiles,27659.03
+S0222,2025-02-03,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,388,Customer_27,Kolhapur,Cash,Aurangabad,1718,300,Orientbell Co.,22663.08
+S0223,2025-07-26,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,469,Customer_8,Nagpur,UPI,Nashik,1378,436,Kajaria Tiles,27394.29
+S0224,2025-01-10,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,312,Customer_81,Nagpur,Cash,Pune,1744,218,Orientbell Co.,16567.2
+S0225,2025-03-31,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,317,Customer_179,Pune,Bank Transfer,Mumbai,651,213,Kajaria Tiles,18515.97
+S0226,2025-09-23,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,77,Customer_34,Kolhapur,Cash,Nagpur,1117,499,Kajaria Tiles,6473.39
+S0227,2025-10-03,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,179,Customer_159,Solapur,Bank Transfer,Nagpur,1080,180,Nitco Tiles,19061.71
+S0228,2025-03-26,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,66,Customer_43,Thane,UPI,Pune,1357,104,Nitco Tiles,5548.62
+S0229,2025-06-17,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,386,Customer_58,Mumbai,UPI,Mumbai,1744,327,Orientbell Co.,32451.02
+S0230,2025-02-17,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,374,Customer_63,Aurangabad,Cash,Mumbai,1770,389,Kajaria Tiles,28730.68
+S0231,2025-03-20,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,424,Customer_15,Solapur,Credit Card,Nagpur,1298,465,Somany Dealers,24765.84
+S0232,2025-10-26,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,262,Customer_198,Mumbai,Credit Card,Pune,757,231,Orientbell Co.,22754.7
+S0233,2025-07-17,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,126,Customer_92,Thane,UPI,Aurangabad,620,263,Orientbell Co.,6690.6
+S0234,2025-08-06,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,371,Customer_145,Kolhapur,UPI,Aurangabad,1632,428,Kajaria Tiles,32221.35
+S0235,2025-07-04,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,451,Customer_179,Thane,UPI,Nashik,119,417,Nitco Tiles,26342.91
+S0236,2025-04-25,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,411,Customer_121,Nagpur,Credit Card,Nagpur,237,262,Nitco Tiles,21824.1
+S0237,2025-03-31,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,261,Customer_141,Thane,Bank Transfer,Mumbai,1786,315,Kajaria Tiles,15245.01
+S0238,2025-04-26,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,130,Customer_115,Solapur,Cash,Nagpur,1790,479,Marble India,9986.6
+S0239,2025-07-20,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,177,Customer_168,Nagpur,Cash,Aurangabad,1852,394,Somany Dealers,18848.73
+S0240,2025-09-25,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,112,Customer_147,Mumbai,Cash,Mumbai,847,386,Marble India,6541.92
+S0241,2025-05-16,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,178,Customer_70,Aurangabad,Credit Card,Nagpur,1087,231,Nitco Tiles,13673.96
+S0242,2025-09-03,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,51,Customer_143,Mumbai,Credit Card,Mumbai,759,478,Orientbell Co.,2708.1
+S0243,2025-07-16,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,424,Customer_161,Mumbai,Cash,Nashik,120,253,Somany Dealers,35645.68
+S0244,2025-10-02,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,145,Customer_65,Nashik,Cash,Nagpur,704,358,Marble India,8469.45
+S0245,2025-01-18,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,94,Customer_189,Kolhapur,Cash,Pune,501,181,Somany Dealers,7221.08
+S0246,2025-01-25,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,371,Customer_86,Aurangabad,Bank Transfer,Nashik,502,387,Johnson Tiles,39507.79
+S0247,2025-02-02,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,101,Customer_42,Thane,Cash,Pune,1881,189,Kajaria Tiles,5899.41
+S0248,2025-01-14,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,214,Customer_51,Nashik,UPI,Nagpur,841,443,Johnson Tiles,16439.48
+S0249,2025-01-14,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,317,Customer_19,Aurangabad,Cash,Pune,927,288,Marble India,33757.33
+S0250,2025-01-15,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,387,Customer_128,Nagpur,Bank Transfer,Mumbai,1244,221,Nitco Tiles,32535.09
+S0251,2025-03-08,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,327,Customer_86,Pune,Cash,Nagpur,199,286,Somany Dealers,17363.7
+S0252,2025-01-21,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,477,Customer_103,Pune,Credit Card,Nashik,516,262,Kajaria Tiles,50795.73
+S0253,2025-04-11,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,257,Customer_184,Nashik,Bank Transfer,Nashik,976,358,Nitco Tiles,13646.7
+S0254,2025-04-02,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,304,Customer_16,Mumbai,UPI,Aurangabad,628,466,Marble India,26402.4
+S0255,2025-01-15,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,479,Customer_85,Solapur,Bank Transfer,Aurangabad,576,448,Kajaria Tiles,40269.53
+S0256,2025-09-21,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,345,Customer_187,Nagpur,Cash,Aurangabad,777,198,Kajaria Tiles,29963.25
+S0257,2025-08-28,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,367,Customer_143,Pune,UPI,Nashik,1725,145,Marble India,31873.95
+S0258,2025-02-05,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,448,Customer_23,Thane,UPI,Pune,331,309,Kajaria Tiles,37663.36
+S0259,2025-06-11,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,183,Customer_163,Aurangabad,Cash,Nagpur,1902,476,Somany Dealers,19487.67
+S0260,2025-06-16,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,491,Customer_139,Kolhapur,UPI,Nagpur,348,417,Marble India,37718.62
+S0261,2025-04-09,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,248,Customer_21,Nashik,Bank Transfer,Aurangabad,1145,292,Johnson Tiles,20849.36
+S0262,2025-04-23,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,424,Customer_154,Solapur,Credit Card,Mumbai,184,256,Nitco Tiles,24765.84
+S0263,2025-10-13,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,205,Customer_59,Kolhapur,Credit Card,Aurangabad,1053,163,Kajaria Tiles,17234.35
+S0264,2025-07-30,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,495,Customer_166,Pune,Credit Card,Mumbai,1433,498,Johnson Tiles,52712.55
+S0265,2025-04-20,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,189,Customer_155,Mumbai,Cash,Nashik,1437,304,Marble India,15889.23
+S0266,2025-03-10,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,203,Customer_195,Mumbai,Credit Card,Pune,1633,370,Nitco Tiles,17630.55
+S0267,2025-05-25,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,487,Customer_36,Pune,UPI,Pune,1107,269,Marble India,37411.34
+S0268,2025-09-07,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,468,Customer_139,Mumbai,UPI,Mumbai,1218,326,Orientbell Co.,39344.76
+S0269,2025-09-07,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,195,Customer_104,Aurangabad,UPI,Pune,1982,350,Somany Dealers,20765.55
+S0270,2025-05-01,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,233,Customer_104,Mumbai,Credit Card,Nagpur,949,156,Orientbell Co.,19588.31
+S0271,2025-10-08,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,86,Customer_166,Nagpur,Cash,Nagpur,244,397,Orientbell Co.,7230.02
+S0272,2025-06-08,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,486,Customer_67,Aurangabad,Cash,Nagpur,1699,318,Kajaria Tiles,42209.1
+S0273,2025-07-09,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,337,Customer_69,Nagpur,Credit Card,Mumbai,702,403,Marble India,28331.59
+S0274,2025-06-14,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,186,Customer_83,Nashik,UPI,Aurangabad,1091,421,Orientbell Co.,15637.02
+S0275,2025-10-24,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,411,Customer_141,Aurangabad,Bank Transfer,Nashik,753,395,Marble India,43767.39
+S0276,2025-04-02,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,304,Customer_187,Aurangabad,Bank Transfer,Nashik,464,384,Kajaria Tiles,17756.64
+S0277,2025-09-01,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,269,Customer_107,Thane,Cash,Pune,1854,423,Kajaria Tiles,28645.81
+S0278,2025-03-22,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,60,Customer_47,Mumbai,UPI,Nashik,1464,432,Orientbell Co.,4609.2
+S0279,2025-10-12,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,96,Customer_71,Thane,Cash,Mumbai,1035,309,Somany Dealers,10223.04
+S0280,2025-08-21,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,104,Customer_139,Nagpur,Cash,Nashik,1412,260,Nitco Tiles,11074.96
+S0281,2025-08-11,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,440,Customer_51,Pune,UPI,Nagpur,1509,100,Nitco Tiles,25700.4
+S0282,2025-08-27,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,416,Customer_145,Nashik,Credit Card,Nagpur,1649,469,Somany Dealers,31957.12
+S0283,2025-02-02,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,336,Customer_17,Aurangabad,Credit Card,Nagpur,1610,496,Marble India,29181.6
+S0284,2025-03-09,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,321,Customer_77,Kolhapur,Cash,Aurangabad,1667,183,Johnson Tiles,26986.47
+S0285,2025-09-08,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,490,Customer_2,Nagpur,Cash,Aurangabad,291,132,Marble India,26019.0
+S0286,2025-07-08,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,146,Customer_141,Kolhapur,Cash,Nagpur,368,330,Marble India,12274.22
+S0287,2025-03-24,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,353,Customer_199,Mumbai,Cash,Mumbai,152,307,Orientbell Co.,30658.05
+S0288,2025-04-17,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,246,Customer_147,Solapur,Cash,Nashik,1723,407,Nitco Tiles,21365.1
+S0289,2025-06-05,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,313,Customer_37,Pune,Cash,Mumbai,1306,287,Nitco Tiles,26313.91
+S0290,2025-03-31,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,199,Customer_71,Kolhapur,Cash,Mumbai,1516,279,Nitco Tiles,15287.18
+S0291,2025-10-22,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,323,Customer_48,Kolhapur,Credit Card,Aurangabad,1844,126,Orientbell Co.,27154.61
+S0292,2025-10-25,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,482,Customer_153,Thane,Bank Transfer,Aurangabad,1571,458,Johnson Tiles,40521.74
+S0293,2025-05-09,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,364,Customer_117,Pune,UPI,Nagpur,766,161,Somany Dealers,19328.4
+S0294,2025-05-22,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,383,Customer_168,Kolhapur,Credit Card,Nashik,1608,229,Kajaria Tiles,20337.3
+S0295,2025-01-18,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,375,Customer_52,Nashik,Bank Transfer,Nagpur,1008,432,Marble India,39933.75
+S0296,2025-05-16,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,136,Customer_38,Pune,Credit Card,Nashik,1393,439,Marble India,11811.6
+S0297,2025-03-27,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,105,Customer_157,Mumbai,Credit Card,Pune,1277,479,Johnson Tiles,6133.05
+S0298,2025-02-12,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,99,Customer_40,Mumbai,Cash,Aurangabad,1990,289,Marble India,7605.18
+S0299,2025-02-11,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,74,Customer_152,Thane,UPI,Nashik,1617,228,Johnson Tiles,6426.9
+S0300,2025-08-09,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,71,Customer_199,Thane,UPI,Mumbai,1507,161,Somany Dealers,5968.97
+S0301,2025-08-11,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,326,Customer_44,Solapur,UPI,Nagpur,1994,247,Johnson Tiles,34715.74
+S0302,2025-04-20,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,62,Customer_56,Aurangabad,Credit Card,Mumbai,1983,258,Marble India,5212.34
+S0303,2025-04-21,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,361,Customer_26,Pune,Credit Card,Nashik,208,170,Johnson Tiles,31352.85
+S0304,2025-08-14,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,280,Customer_137,Kolhapur,Cash,Mumbai,1130,325,Somany Dealers,16354.8
+S0305,2025-06-09,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,445,Customer_143,Solapur,Cash,Nagpur,1917,436,Johnson Tiles,23629.5
+S0306,2025-09-19,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,254,Customer_12,Mumbai,Credit Card,Nashik,716,265,Somany Dealers,14836.14
+S0307,2025-06-11,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,143,Customer_196,Mumbai,UPI,Aurangabad,1180,197,Orientbell Co.,7593.3
+S0308,2025-07-22,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,349,Customer_113,Pune,Credit Card,Nashik,1822,456,Somany Dealers,29340.43
+S0309,2025-09-12,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,231,Customer_76,Pune,UPI,Nashik,1618,308,Johnson Tiles,17745.42
+S0310,2025-03-29,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,397,Customer_124,Solapur,Bank Transfer,Pune,473,371,Nitco Tiles,33375.79
+S0311,2025-04-08,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,139,Customer_99,Kolhapur,Bank Transfer,Pune,1492,454,Marble India,7380.9
+S0312,2025-10-02,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,376,Customer_93,Thane,UPI,Mumbai,1560,268,Johnson Tiles,31610.32
+S0313,2025-06-20,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,468,Customer_92,Nashik,Cash,Mumbai,1046,457,Somany Dealers,39344.76
+S0314,2025-05-21,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,90,Customer_63,Mumbai,Credit Card,Nagpur,240,453,Orientbell Co.,7816.5
+S0315,2025-07-07,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,150,Customer_139,Nagpur,Cash,Pune,443,260,Orientbell Co.,15973.5
+S0316,2025-05-21,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,229,Customer_97,Thane,Credit Card,Nashik,1302,305,Somany Dealers,13375.89
+S0317,2025-01-04,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,178,Customer_91,Nashik,Bank Transfer,Mumbai,169,194,Kajaria Tiles,14964.46
+S0318,2025-07-03,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,456,Customer_182,Nagpur,Cash,Nashik,866,324,Johnson Tiles,35029.92
+S0319,2025-01-21,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,136,Customer_88,Solapur,Cash,Pune,1789,454,Orientbell Co.,7221.6
+S0320,2025-07-14,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,288,Customer_68,Thane,Bank Transfer,Aurangabad,366,253,Orientbell Co.,16822.08
+S0321,2025-03-22,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,227,Customer_119,Thane,Bank Transfer,Mumbai,1730,170,Somany Dealers,12053.7
+S0322,2025-04-04,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,286,Customer_90,Pune,Cash,Aurangabad,1720,209,Somany Dealers,24839.1
+S0323,2025-01-03,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,185,Customer_149,Pune,Credit Card,Aurangabad,886,380,Orientbell Co.,19700.65
+S0324,2025-05-06,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,146,Customer_20,Nashik,Bank Transfer,Mumbai,1955,183,Kajaria Tiles,15547.54
+S0325,2025-04-29,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,332,Customer_105,Nagpur,Credit Card,Nashik,185,189,Johnson Tiles,17629.2
+S0326,2025-07-05,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,173,Customer_23,Nagpur,UPI,Aurangabad,1990,191,Nitco Tiles,10104.93
+S0327,2025-03-04,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,169,Customer_3,Solapur,Cash,Nagpur,1980,445,Orientbell Co.,8973.9
+S0328,2025-09-18,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,254,Customer_88,Kolhapur,UPI,Aurangabad,498,301,Marble India,27048.46
+S0329,2025-08-29,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,140,Customer_75,Solapur,Cash,Nagpur,379,371,Marble India,8177.4
+S0330,2025-08-01,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,190,Customer_110,Kolhapur,Credit Card,Aurangabad,816,347,Orientbell Co.,20233.1
+S0331,2025-10-19,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,270,Customer_76,Nashik,Bank Transfer,Mumbai,1169,219,Orientbell Co.,20741.4
+S0332,2025-04-28,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,404,Customer_121,Kolhapur,Cash,Mumbai,888,181,Somany Dealers,23597.64
+S0333,2025-05-04,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,271,Customer_180,Thane,Credit Card,Mumbai,414,101,Nitco Tiles,22782.97
+S0334,2025-03-10,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,416,Customer_141,Thane,UPI,Aurangabad,720,271,Nitco Tiles,44299.84
+S0335,2025-01-20,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,291,Customer_170,Kolhapur,Cash,Nagpur,903,201,Orientbell Co.,22354.62
+S0336,2025-02-21,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,346,Customer_195,Aurangabad,Credit Card,Nashik,644,199,Orientbell Co.,30050.1
+S0337,2025-03-20,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,291,Customer_29,Solapur,Credit Card,Mumbai,653,236,Marble India,30988.59
+S0338,2025-07-06,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,306,Customer_130,Mumbai,Credit Card,Mumbai,475,365,Somany Dealers,23506.92
+S0339,2025-05-06,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,96,Customer_75,Solapur,Credit Card,Mumbai,1069,145,Somany Dealers,5097.6
+S0340,2025-01-27,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,387,Customer_151,Nagpur,Cash,Mumbai,448,414,Kajaria Tiles,22604.67
+S0341,2025-02-05,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,103,Customer_138,Kolhapur,UPI,Pune,690,191,Marble India,8945.55
+S0342,2025-01-16,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,252,Customer_171,Mumbai,Cash,Pune,987,392,Johnson Tiles,26835.48
+S0343,2025-10-24,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,337,Customer_138,Thane,Bank Transfer,Nagpur,809,111,Orientbell Co.,35887.13
+S0344,2025-02-12,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,136,Customer_46,Aurangabad,Cash,Nashik,1554,245,Kajaria Tiles,14482.64
+S0345,2025-03-12,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,482,Customer_129,Pune,Bank Transfer,Nagpur,457,392,Marble India,25594.2
+S0346,2025-08-14,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,131,Customer_155,Aurangabad,Cash,Pune,1868,310,Marble India,10063.42
+S0347,2025-05-04,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,451,Customer_15,Solapur,Cash,Aurangabad,774,478,Johnson Tiles,34645.82
+S0348,2025-09-21,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,384,Customer_49,Nagpur,Bank Transfer,Nashik,1571,453,Orientbell Co.,22429.44
+S0349,2025-06-06,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,434,Customer_44,Solapur,UPI,Mumbai,639,379,Johnson Tiles,25349.94
+S0350,2025-06-06,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,115,Customer_120,Nagpur,UPI,Aurangabad,1472,262,Marble India,12246.35
+S0351,2025-07-27,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,223,Customer_114,Nagpur,UPI,Pune,636,462,Johnson Tiles,17130.86
+S0352,2025-07-30,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,248,Customer_192,Aurangabad,UPI,Mumbai,823,290,Nitco Tiles,26409.52
+S0353,2025-10-25,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,126,Customer_99,Nashik,Credit Card,Nagpur,1487,208,Somany Dealers,10592.82
+S0354,2025-03-08,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,209,Customer_57,Thane,UPI,Aurangabad,785,174,Nitco Tiles,12207.69
+S0355,2025-06-10,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,195,Customer_57,Thane,Credit Card,Pune,483,362,Johnson Tiles,20765.55
+S0356,2025-08-04,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,60,Customer_83,Pune,Bank Transfer,Aurangabad,1795,142,Johnson Tiles,5211.0
+S0357,2025-07-14,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,117,Customer_103,Nashik,UPI,Nagpur,1184,163,Orientbell Co.,8987.94
+S0358,2025-04-16,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,142,Customer_120,Nagpur,Cash,Nagpur,519,249,Somany Dealers,11937.94
+S0359,2025-01-08,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,402,Customer_3,Mumbai,Credit Card,Nashik,1462,126,Johnson Tiles,34913.7
+S0360,2025-02-17,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,443,Customer_200,Mumbai,UPI,Nashik,1441,358,Orientbell Co.,23523.3
+S0361,2025-10-02,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,97,Customer_167,Pune,Cash,Nagpur,912,250,Kajaria Tiles,8154.79
+S0362,2025-01-13,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,207,Customer_108,Aurangabad,UPI,Aurangabad,176,456,Somany Dealers,15901.74
+S0363,2025-09-20,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,57,Customer_193,Solapur,Bank Transfer,Pune,161,404,Somany Dealers,3329.37
+S0364,2025-03-14,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,443,Customer_13,Pune,Credit Card,Aurangabad,1608,358,Johnson Tiles,34031.26
+S0365,2025-03-10,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,354,Customer_116,Thane,Bank Transfer,Mumbai,1401,268,Kajaria Tiles,37697.46
+S0366,2025-08-19,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,371,Customer_184,Kolhapur,Bank Transfer,Nagpur,680,252,Kajaria Tiles,32221.35
+S0367,2025-07-10,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,147,Customer_193,Nagpur,Cash,Mumbai,1091,416,Orientbell Co.,11292.54
+S0368,2025-08-01,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,52,Customer_140,Thane,Bank Transfer,Pune,573,443,Somany Dealers,4516.2
+S0369,2025-01-16,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,206,Customer_145,Nashik,UPI,Mumbai,374,447,Orientbell Co.,10938.6
+S0370,2025-01-26,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,487,Customer_133,Thane,UPI,Nagpur,1722,415,Somany Dealers,42295.95
+S0371,2025-03-11,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,363,Customer_109,Aurangabad,Bank Transfer,Aurangabad,701,143,Marble India,38655.87
+S0372,2025-01-06,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,489,Customer_74,Solapur,Credit Card,Pune,1872,497,Kajaria Tiles,25965.9
+S0373,2025-05-15,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,496,Customer_70,Aurangabad,Cash,Mumbai,117,278,Johnson Tiles,26337.6
+S0374,2025-08-23,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,345,Customer_161,Pune,UPI,Pune,1402,302,Somany Dealers,29004.15
+S0375,2025-03-19,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,452,Customer_131,Nagpur,UPI,Aurangabad,793,371,Orientbell Co.,34722.64
+S0376,2025-06-20,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,456,Customer_93,Solapur,UPI,Nashik,1100,137,Somany Dealers,24213.6
+S0377,2025-05-06,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,158,Customer_110,Thane,UPI,Pune,1406,381,Nitco Tiles,13722.3
+S0378,2025-07-30,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,453,Customer_38,Mumbai,UPI,Pune,1165,300,Marble India,34799.46
+S0379,2025-10-12,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,395,Customer_12,Aurangabad,Credit Card,Nagpur,293,233,Kajaria Tiles,23071.95
+S0380,2025-03-27,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,365,Customer_152,Kolhapur,UPI,Mumbai,174,265,Somany Dealers,21319.65
+S0381,2025-10-26,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,395,Customer_28,Aurangabad,Credit Card,Pune,1186,230,Johnson Tiles,30343.9
+S0382,2025-01-23,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,288,Customer_163,Mumbai,UPI,Nagpur,573,254,Marble India,24212.16
+S0383,2025-07-08,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,446,Customer_105,Aurangabad,UPI,Nashik,749,192,Kajaria Tiles,38735.1
+S0384,2025-02-23,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,69,Customer_28,Thane,Bank Transfer,Pune,1057,108,Kajaria Tiles,3663.9
+S0385,2025-05-12,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,336,Customer_118,Aurangabad,UPI,Nashik,1963,221,Orientbell Co.,28247.52
+S0386,2025-01-25,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,468,Customer_128,Solapur,Bank Transfer,Mumbai,1945,250,Kajaria Tiles,39344.76
+S0387,2025-02-04,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,351,Customer_6,Solapur,Bank Transfer,Pune,186,140,Marble India,26963.82
+S0388,2025-06-19,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,335,Customer_56,Aurangabad,Credit Card,Nagpur,1169,222,Somany Dealers,19567.35
+S0389,2025-08-14,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,292,Customer_183,Nashik,Cash,Mumbai,863,102,Johnson Tiles,31095.08
+S0390,2025-09-18,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,407,Customer_144,Kolhapur,Bank Transfer,Nashik,173,242,Orientbell Co.,31265.74
+S0391,2025-02-18,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,151,Customer_125,Nashik,UPI,Nashik,752,180,Marble India,11599.82
+S0392,2025-04-07,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,319,Customer_147,Solapur,Credit Card,Mumbai,175,429,Johnson Tiles,27705.15
+S0393,2025-04-02,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,449,Customer_194,Thane,Credit Card,Mumbai,497,353,Kajaria Tiles,34492.18
+S0394,2025-06-29,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,203,Customer_145,Aurangabad,Credit Card,Pune,999,366,Kajaria Tiles,17630.55
+S0395,2025-08-29,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,281,Customer_195,Thane,UPI,Mumbai,508,370,Johnson Tiles,24404.85
+S0396,2025-10-23,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,250,Customer_130,Aurangabad,UPI,Pune,352,472,Orientbell Co.,19205.0
+S0397,2025-09-07,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,295,Customer_5,Nagpur,Cash,Mumbai,1223,131,Kajaria Tiles,24800.65
+S0398,2025-05-17,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,408,Customer_15,Pune,Bank Transfer,Mumbai,834,482,Kajaria Tiles,43447.92
+S0399,2025-05-31,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,334,Customer_46,Solapur,UPI,Nagpur,307,433,Orientbell Co.,29007.9
+S0400,2025-10-18,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,236,Customer_96,Pune,Credit Card,Nagpur,994,201,Orientbell Co.,25131.64
+S0401,2025-10-18,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,437,Customer_37,Nagpur,Cash,Nashik,300,494,Nitco Tiles,23204.7
+S0402,2025-04-26,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,267,Customer_46,Pune,Bank Transfer,Nagpur,499,439,Somany Dealers,28432.83
+S0403,2025-07-05,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,488,Customer_176,Mumbai,Cash,Aurangabad,1158,463,Kajaria Tiles,37488.16
+S0404,2025-05-30,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,238,Customer_66,Nagpur,Bank Transfer,Nagpur,1754,471,Johnson Tiles,20670.3
+S0405,2025-09-08,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,406,Customer_173,Nagpur,Credit Card,Mumbai,648,411,Nitco Tiles,35261.1
+S0406,2025-01-14,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,360,Customer_112,Pune,Cash,Nagpur,1617,344,Orientbell Co.,21027.6
+S0407,2025-02-08,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,193,Customer_9,Kolhapur,UPI,Nagpur,1617,105,Nitco Tiles,14826.26
+S0408,2025-06-25,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,52,Customer_199,Thane,Credit Card,Mumbai,496,139,Johnson Tiles,2761.2
+S0409,2025-10-06,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,166,Customer_107,Mumbai,Credit Card,Nagpur,1696,242,Somany Dealers,13955.62
+S0410,2025-01-23,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,81,Customer_70,Pune,Cash,Nagpur,653,292,Kajaria Tiles,4731.21
+S0411,2025-08-15,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,216,Customer_181,Mumbai,Credit Card,Nagpur,301,490,Kajaria Tiles,12616.56
+S0412,2025-07-05,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,249,Customer_85,Thane,Credit Card,Pune,1462,437,Nitco Tiles,13221.9
+S0413,2025-07-23,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,262,Customer_146,Pune,UPI,Mumbai,735,120,Nitco Tiles,13912.2
+S0414,2025-03-20,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,309,Customer_29,Mumbai,UPI,Pune,369,207,Nitco Tiles,25977.63
+S0415,2025-03-08,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,73,Customer_10,Pune,UPI,Mumbai,1231,476,Somany Dealers,6137.11
+S0416,2025-01-02,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,79,Customer_61,Mumbai,UPI,Pune,1894,431,Nitco Tiles,8412.71
+S0417,2025-07-25,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,440,Customer_49,Nashik,Credit Card,Nashik,1575,115,Marble India,25700.4
+S0418,2025-09-28,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,112,Customer_160,Pune,Bank Transfer,Nashik,920,449,Orientbell Co.,8603.84
+S0419,2025-02-13,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,460,Customer_113,Aurangabad,Credit Card,Nashik,575,478,Kajaria Tiles,35337.2
+S0420,2025-09-17,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,196,Customer_111,Nashik,Credit Card,Mumbai,577,358,Orientbell Co.,10407.6
+S0421,2025-07-09,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,62,Customer_190,Thane,Bank Transfer,Pune,1331,411,Johnson Tiles,3292.2
+S0422,2025-08-31,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,336,Customer_40,Thane,Bank Transfer,Nagpur,945,178,Kajaria Tiles,28247.52
+S0423,2025-07-28,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,259,Customer_193,Mumbai,Bank Transfer,Pune,1752,133,Somany Dealers,19896.38
+S0424,2025-09-22,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,170,Customer_40,Thane,Credit Card,Mumbai,1387,363,Johnson Tiles,14291.9
+S0425,2025-02-03,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,233,Customer_43,Aurangabad,Cash,Nashik,1952,160,Johnson Tiles,12372.3
+S0426,2025-04-03,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,379,Customer_24,Solapur,Bank Transfer,Aurangabad,326,338,Kajaria Tiles,31862.53
+S0427,2025-03-16,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,323,Customer_181,Thane,UPI,Mumbai,1748,426,Marble India,17151.3
+S0428,2025-01-17,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,190,Customer_18,Mumbai,Bank Transfer,Aurangabad,342,471,Orientbell Co.,11097.9
+S0429,2025-05-21,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,63,Customer_48,Nashik,Cash,Nagpur,1060,300,Orientbell Co.,5296.41
+S0430,2025-01-18,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,424,Customer_144,Solapur,Bank Transfer,Aurangabad,1680,240,Marble India,36824.4
+S0431,2025-02-16,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,75,Customer_6,Nashik,Cash,Pune,1848,324,Orientbell Co.,4380.75
+S0432,2025-07-13,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,445,Customer_37,Nagpur,Cash,Nashik,1561,164,Johnson Tiles,38648.25
+S0433,2025-04-14,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,184,Customer_17,Nashik,Bank Transfer,Mumbai,602,303,Kajaria Tiles,19594.16
+S0434,2025-10-02,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,199,Customer_66,Nagpur,Bank Transfer,Pune,504,199,Orientbell Co.,15287.18
+S0435,2025-09-05,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,382,Customer_38,Pune,Bank Transfer,Aurangabad,686,193,Marble India,33176.7
+S0436,2025-08-02,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,143,Customer_70,Kolhapur,Credit Card,Nashik,185,219,Marble India,7593.3
+S0437,2025-08-01,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,426,Customer_67,Mumbai,Bank Transfer,Pune,1806,340,Marble India,36998.1
+S0438,2025-03-21,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,428,Customer_83,Solapur,UPI,Nagpur,1950,401,Johnson Tiles,45577.72
+S0439,2025-01-07,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,151,Customer_136,Thane,Credit Card,Pune,129,378,Johnson Tiles,8819.91
+S0440,2025-08-16,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,111,Customer_35,Nagpur,Bank Transfer,Pune,1877,141,Johnson Tiles,6483.51
+S0441,2025-02-27,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,178,Customer_124,Nagpur,Bank Transfer,Mumbai,975,410,Somany Dealers,10396.98
+S0442,2025-06-08,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,306,Customer_200,Thane,Cash,Aurangabad,206,169,Somany Dealers,17873.46
+S0443,2025-03-24,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,463,Customer_89,Kolhapur,Credit Card,Aurangabad,517,471,Kajaria Tiles,38924.41
+S0444,2025-07-09,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,389,Customer_110,Kolhapur,Cash,Pune,1121,430,Kajaria Tiles,22721.49
+S0445,2025-08-31,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,124,Customer_101,Nagpur,Credit Card,Nagpur,1924,248,Marble India,6584.4
+S0446,2025-08-20,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,486,Customer_43,Nashik,Credit Card,Nagpur,1054,456,Nitco Tiles,25806.6
+S0447,2025-06-27,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,491,Customer_193,Solapur,Credit Card,Aurangabad,885,480,Orientbell Co.,52286.59
+S0448,2025-02-16,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,176,Customer_14,Nagpur,Bank Transfer,Aurangabad,1551,289,Marble India,9345.6
+S0449,2025-06-06,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,124,Customer_172,Pune,Cash,Pune,459,137,Somany Dealers,13204.76
+S0450,2025-06-01,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,500,Customer_35,Nashik,Credit Card,Aurangabad,606,293,Somany Dealers,26550.0
+S0451,2025-04-20,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,106,Customer_48,Aurangabad,Bank Transfer,Aurangabad,674,140,Orientbell Co.,11287.94
+S0452,2025-06-18,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,462,Customer_154,Kolhapur,Credit Card,Pune,1999,299,Nitco Tiles,35490.84
+S0453,2025-03-30,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,228,Customer_153,Nashik,Bank Transfer,Aurangabad,1061,134,Johnson Tiles,13317.48
+S0454,2025-06-30,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,175,Customer_16,Aurangabad,Credit Card,Nashik,1711,148,Somany Dealers,13443.5
+S0455,2025-05-02,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,186,Customer_9,Kolhapur,Cash,Nagpur,1770,362,Kajaria Tiles,9876.6
+S0456,2025-05-02,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,267,Customer_64,Kolhapur,UPI,Mumbai,1493,467,Kajaria Tiles,28432.83
+S0457,2025-10-24,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,408,Customer_105,Kolhapur,Credit Card,Nashik,1957,168,Johnson Tiles,35434.8
+S0458,2025-06-28,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,343,Customer_118,Solapur,Cash,Mumbai,1300,402,Nitco Tiles,36526.07
+S0459,2025-02-22,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,288,Customer_53,Nashik,Bank Transfer,Mumbai,820,411,Nitco Tiles,24212.16
+S0460,2025-01-03,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,218,Customer_179,Solapur,UPI,Pune,622,179,Kajaria Tiles,18933.3
+S0461,2025-01-09,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,143,Customer_103,Kolhapur,Credit Card,Pune,377,383,Marble India,7593.3
+S0462,2025-01-30,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,323,Customer_96,Solapur,UPI,Nagpur,397,399,Nitco Tiles,27154.61
+S0463,2025-08-16,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,80,Customer_148,Nagpur,Credit Card,Aurangabad,1772,465,Johnson Tiles,6948.0
+S0464,2025-08-16,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,382,Customer_7,Mumbai,Credit Card,Mumbai,975,442,Somany Dealers,40679.18
+S0465,2025-06-30,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,436,Customer_155,Mumbai,Credit Card,Mumbai,489,495,Marble India,23151.6
+S0466,2025-10-12,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,312,Customer_33,Nashik,Cash,Aurangabad,1227,144,Johnson Tiles,18223.92
+S0467,2025-06-22,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,296,Customer_54,Nagpur,Cash,Nagpur,422,393,Marble India,22738.72
+S0468,2025-05-17,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,476,Customer_161,Kolhapur,Credit Card,Pune,515,466,Orientbell Co.,50689.24
+S0469,2025-09-24,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,361,Customer_166,Aurangabad,Bank Transfer,Mumbai,1103,204,Somany Dealers,21086.01
+S0470,2025-03-13,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,59,Customer_146,Aurangabad,Cash,Pune,405,305,Somany Dealers,5124.15
+S0471,2025-01-16,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,268,Customer_163,Mumbai,Bank Transfer,Pune,1426,227,Johnson Tiles,14230.8
+S0472,2025-03-20,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,144,Customer_87,Pune,Credit Card,Aurangabad,1842,488,Somany Dealers,15334.56
+S0473,2025-08-11,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,284,Customer_6,Nagpur,Cash,Nashik,296,281,Nitco Tiles,23875.88
+S0474,2025-03-15,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,259,Customer_178,Nagpur,Cash,Nagpur,526,231,Kajaria Tiles,19896.38
+S0475,2025-01-20,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,392,Customer_97,Nagpur,Credit Card,Nagpur,1909,323,Johnson Tiles,32955.44
+S0476,2025-01-20,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,195,Customer_132,Thane,UPI,Nashik,101,356,Kajaria Tiles,10354.5
+S0477,2025-05-31,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,475,Customer_65,Pune,UPI,Pune,1398,352,Somany Dealers,25222.5
+S0478,2025-01-12,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,467,Customer_174,Pune,UPI,Nagpur,1439,208,Johnson Tiles,49730.83
+S0479,2025-08-17,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,252,Customer_76,Solapur,Credit Card,Nagpur,1902,386,Nitco Tiles,14719.32
+S0480,2025-06-03,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,385,Customer_96,Pune,Bank Transfer,Nagpur,779,320,Somany Dealers,32366.95
+S0481,2025-06-13,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,173,Customer_152,Mumbai,Cash,Mumbai,890,240,Marble India,10104.93
+S0482,2025-10-14,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,370,Customer_111,Aurangabad,Credit Card,Nashik,1903,202,Kajaria Tiles,28423.4
+S0483,2025-07-21,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,370,Customer_96,Nashik,Cash,Pune,665,293,Marble India,39401.3
+S0484,2025-04-08,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,89,Customer_177,Solapur,Credit Card,Aurangabad,347,447,Somany Dealers,9477.61
+S0485,2025-02-23,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,385,Customer_165,Solapur,UPI,Nashik,1848,382,Somany Dealers,40998.65
+S0486,2025-08-12,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,246,Customer_16,Nagpur,Cash,Nagpur,686,469,Nitco Tiles,21365.1
+S0487,2025-03-15,P004,Porcelain Black,Floor Tile,Orientbell,24x24,Matt,Black,80,8,18,86.85,148,Customer_124,Thane,Credit Card,Pune,915,289,Kajaria Tiles,12853.8
+S0488,2025-05-10,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,325,Customer_193,Pune,Credit Card,Nagpur,1827,285,Marble India,24966.5
+S0489,2025-01-20,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,60,Customer_102,Solapur,Credit Card,Nashik,1320,126,Somany Dealers,3504.6
+S0490,2025-06-06,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,497,Customer_119,Aurangabad,Bank Transfer,Mumbai,1422,290,Johnson Tiles,52925.53
+S0491,2025-09-16,P002,Granite Matt Grey,Floor Tile,Somany,12x12,Matt,Grey,55,10,18,58.41,355,Customer_42,Kolhapur,Cash,Pune,990,117,Marble India,20735.55
+S0492,2025-07-22,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,158,Customer_194,Nashik,UPI,Nagpur,1268,340,Johnson Tiles,8389.8
+S0493,2025-01-20,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,498,Customer_19,Aurangabad,Cash,Nagpur,1912,299,Kajaria Tiles,41866.86
+S0494,2025-01-12,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,478,Customer_23,Solapur,Cash,Pune,725,476,Johnson Tiles,40185.46
+S0495,2025-07-03,P005,Mosaic Blue Mix,Decorative,Johnson,12x12,Glossy,Blue Mix,95,5,18,106.49,497,Customer_46,Thane,Cash,Aurangabad,1582,109,Marble India,52925.53
+S0496,2025-10-27,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,313,Customer_23,Aurangabad,Bank Transfer,Nashik,394,205,Kajaria Tiles,24044.66
+S0497,2025-10-16,P003,Ceramic Wall Beige,Wall Tile,Nitco,18x12,Glossy,Beige,45,0,18,53.1,223,Customer_119,Pune,Credit Card,Pune,1356,278,Marble India,11841.3
+S0498,2025-09-03,P001,Marble Glossy White,Floor Tile,Kajaria,24x24,Glossy,White,75,5,18,84.07,497,Customer_181,Solapur,Credit Card,Mumbai,1550,468,Marble India,41782.79
+S0499,2025-05-18,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,419,Customer_179,Aurangabad,Credit Card,Nagpur,868,448,Orientbell Co.,32187.58
+S0500,2025-05-30,P006,Wood Finish Oak,Floor Tile,Kajaria,36x6,Matt,Brown,70,7,18,76.82,199,Customer_75,Nagpur,UPI,Aurangabad,139,172,Johnson Tiles,15287.18

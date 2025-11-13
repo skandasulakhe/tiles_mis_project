@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tiles Showroom MIS - Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Tiles Showroom MIS</h1>
+    <nav>
+      <a href="index.html">Dashboard</a>
+      <a href="inventory.html">Inventory</a>
+      <a href="products.html">Products</a>
+      <a href="sales.html">Sales</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="php/backup_export.php" target="_blank">Backup (CSV)</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="cards">
+      <div class="card">
+        <h3>Total Sales</h3>
+        <p id="totalSales">₹0</p>
+      </div>
+      <div class="card">
+        <h3>Total Products</h3>
+        <p id="totalProducts">0</p>
+      </div>
+      <div class="card">
+        <h3>Total Stock</h3>
+        <p id="totalStock">0</p>
+      </div>
+    </section>
+
+    <section class="charts">
+      <div class="chart-card">
+        <h4>Sales by Month</h4>
+        <canvas id="salesChart"></canvas>
+      </div>
+      <div class="chart-card">
+        <h4>Stock by Product</h4>
+        <canvas id="stockChart"></canvas>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
