@@ -1,6 +1,7 @@
 async function loadPricing(){
   const res = await fetch('php/fetch_pricing.php');
   const rows = await res.json();
+  rows.pop()
   const tbody = document.querySelector('#pricingTable tbody');
   tbody.innerHTML='';
   rows.forEach(r=>{
